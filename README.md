@@ -1,6 +1,6 @@
 <div style="text-align: center">
 
-# About Snowstar Miao / Taku
+# About Snowstar Miao
 
 Hacky Builder who makes your dream possible.
 
